@@ -1,0 +1,22 @@
+words = {
+    "Apple": "Apùù",
+    "Window": "Ferese",
+    "Garden": "Ọgbà",
+    "Money": "Owó",
+    "School": "Ilé-ẹ̀kọ́",
+    "Freedom": "Òmìnira",
+    "River": "Odò",
+    "Family": "Ìdílé",
+    "Journey": "Ìrìnàjò",
+    "Market": "Ọjà",
+    "Dream": "Àlá",
+    "Chair": "Àga",
+    "Bottle": "Ìgò",
+    "Shadow": "Òjìji",
+    "Morning": "Òwúrọ̀",
+    "Friend": "Ọ̀rẹ́",
+    "Courage": "Ìgboyà",
+    "Village": "Abúlé",
+    "Candle": "Fìtílà",
+    "Happiness": "Ayọ̀"
+}
