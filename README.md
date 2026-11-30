@@ -1,7 +1,16 @@
 Name: Adriel Alabegbe
 
 
-Matrix No: BHU/26/04/10/0013
+Matric No: BHU/26/04/10/0013
 
 
 Git hub ID: Ayydee2112
+
+
+Name: Obinna Gideon Akachukwu 
+
+
+Matric No: Bhu/26/04/13/0014
+
+
+GitHub ID: onlyhalo1234
